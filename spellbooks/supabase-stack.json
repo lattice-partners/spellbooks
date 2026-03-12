@@ -1,0 +1,16 @@
+{
+  "name": "supabase-stack",
+  "description": "Supabase and database-oriented agent skill bundle.",
+  "skills": [
+    {
+      "name": "supabase-postgres-best-practices",
+      "remote": "supabase-core",
+      "skillPath": "skills/supabase-postgres-best-practices"
+    },
+    {
+      "name": "react-best-practices",
+      "remote": "vercel-core",
+      "skillPath": "skills/react-best-practices"
+    }
+  ]
+}

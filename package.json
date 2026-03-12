@@ -1,0 +1,42 @@
+{
+  "name": "spellbook-cli",
+  "version": "0.1.0",
+  "description": "Manage declarative AI skill configurations across coding agents.",
+  "type": "module",
+  "bin": {
+    "spellbook": "dist/cli.js"
+  },
+  "main": "dist/cli.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/cli.ts --format esm --dts --clean",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai",
+    "skills",
+    "cli",
+    "spellbook"
+  ],
+  "author": "Lattice Partners",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "incur": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsup": "latest",
+    "tsx": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}

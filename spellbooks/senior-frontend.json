@@ -1,0 +1,21 @@
+{
+  "name": "senior-frontend",
+  "description": "Frontend-heavy skill stack for React and UI quality.",
+  "skills": [
+    {
+      "name": "react-best-practices",
+      "remote": "vercel-core",
+      "skillPath": "skills/react-best-practices"
+    },
+    {
+      "name": "react-ui-patterns",
+      "remote": "community",
+      "skillPath": "skills/frontend/react-ui-patterns"
+    },
+    {
+      "name": "composition-patterns",
+      "remote": "vercel-core",
+      "skillPath": "skills/composition-patterns"
+    }
+  ]
+}

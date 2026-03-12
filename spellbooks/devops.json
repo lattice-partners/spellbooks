@@ -1,0 +1,16 @@
+{
+  "name": "devops",
+  "description": "Deployment and operations-oriented baseline skill bundle.",
+  "skills": [
+    {
+      "name": "vercel-deploy-claimable",
+      "remote": "vercel-core",
+      "skillPath": "skills/claude.ai/vercel-deploy-claimable"
+    },
+    {
+      "name": "backend-dev-guidelines",
+      "remote": "community",
+      "skillPath": "skills/backend/backend-dev-guidelines"
+    }
+  ]
+}

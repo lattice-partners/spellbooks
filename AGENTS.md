@@ -1,0 +1,29 @@
+# AGENTS
+
+- Scope: `spellbook-cli` workspace root.
+- Stack: Node 20+, TypeScript ESM, `incur`, `zod`, `vitest`.
+- Core files:
+  - CLI entry: `src/cli.ts`
+  - Command impl: `src/commands/*.ts`
+  - Manifest/lock IO: `src/lib/manifest.ts`
+  - Git ops: `src/lib/git.ts`
+  - Bindings: `src/lib/bindings.ts`
+  - Patch ops: `src/lib/patches.ts`
+  - Spellbooks: `src/lib/spellbooks.ts`, `spellbooks/*.json`
+- State contracts:
+  - Intent: `.spellbook.json`
+  - Deterministic lock: `.spellbook.lock.json`
+  - Local diffs: `.spellbook/patches/*.patch`
+  - Intent keys: `activeSkills`, `spellbook`
+- Skill states: `pure | modified | ejected`
+- Default behavior:
+  - Source mgmt: git submodules pinned by commit.
+  - Bind mode: symlink-first; `--copy` fallback.
+  - `add` does not auto-bind; use CTA to `bind`.
+- Required docs location:
+  - Guides/docs/plans under `resources/`
+  - Future plans under `resources/plans/`
+- Operational checks before finish:
+  - `npm run typecheck`
+  - `npm test`
+- If architecture-impacting change: update `resources/architecture.md` + this file (succinct).
